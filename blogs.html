@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <meta name="description" content="Read our latest blog posts about pump maintenance, industry trends, energy efficiency, and best practices in industrial pump applications.">
+    <meta name="keywords" content="pump blog, industrial pump maintenance, pump efficiency, pump technology, industry insights">
+    <title>Blogs - Industrial Pump Insights & News</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <img src="images/jay-industries.png.png" alt="Jay-Industries">
+                </div>
+                <span>Jay Industries</span>
+            </div>
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+                <div class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Blog Header -->
+    <section class="blog-header">
+        <div class="container">
+            <h1>Industry Insights & News</h1>
+            <p style="font-size: 1.2rem; margin-top: 1rem;">Stay informed with the latest trends, tips, and best practices</p>
+        </div>
+    </section>
+
+    <!-- Search Bar -->
+    <section class="section" style="padding-top: 2rem;">
+        <div class="container">
+            <div class="blog-search-bar">
+                <input type="text" id="blogSearch" placeholder="Search blogs...">
+                <button class="btn btn-primary" onclick="searchBlogs()">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Listing -->
+    <section class="section">
+        <div class="container">
+            <div class="blog-preview" id="blogList">
+                <!-- Blog Post 1 -->
+                <div class="blog-card" data-category="maintenance" data-title="Magnetic Drive Pumps: Safe, Reliable, and Leak-Proof Fluid Transfer Solution – A Comprehensive Guide">
+                    <img src="images/Magnetic-Drive-Pumps.jpg.jpg" alt="Pump Maintenance Guide">
+                    <div class="blog-card-content">
+                        <div class="blog-card-date">Aug 15, 2025</div>
+                        <h3>Magnetic Drive Pumps: Safe, Reliable, and Leak-Proof Fluid Transfer Solution – A Comprehensive Guide</h3>
+                        <p>Fluid movement is a core requirement in industries today, whether it’s chemical manufacturing, pharmaceutical blending, wastewater treatment, or metal finishing.</p>
+                        <center><a href="#" class="btn btn-secondary" style="margin-top: 1rem;">Read Full Article</a></center>
+                    </div>
+                </div>
+
+                <!-- Blog Post 2 -->
+                <div class="blog-card" data-category="efficiency" data-title="The Engineer’s Guide to High-Efficiency Self-Priming Pump">
+                    <img src="images/Self-Priming-Pump.jpg.png" alt="Energy Efficiency">
+                    <div class="blog-card-content">
+                        <div class="blog-card-date">Aug 02, 2025</div>
+                        <h3>The Engineer’s Guide to High-Efficiency Self-Priming Pump</h3>
+                        <p>In industries where reliability, efficiency, and uninterrupted fluid transfer matter, Self-Priming Pump have become a preferred choice.</p>
+                    <center><a href="#" class="btn btn-secondary" style="margin-top: 1rem;">Read Full Article</a></center>
+                    </div>
+                </div>
+
+                <!-- Blog Post 3 -->
+                <div class="blog-card" data-category="technology" data-title="Gear Pumps: The Complete Industrial Guide for High-Performance Fluid Transfer">
+                    <img src="images/Gear-pumps.jpg.png" alt="Industry Trends">
+                    <div class="blog-card-content">
+                        <div class="blog-card-date">July 22, 2025</div>
+                        <h3>Gear Pumps: The Complete Industrial Guide for High-Performance Fluid Transfer</h3>
+                        <p>Gear Pump continue to be one of the most reliable, efficient, and easy-to-maintain pumping solutions.</p>
+                    <center><a href="#" class="btn btn-secondary" style="margin-top: 1rem;">Read Full Article</a></center>
+                    </div>
+                </div>
+
+                <!-- Blog Post 4 -->
+                <div class="blog-card" data-category="tips" data-title="Selecting the Right Pump for Your Application">
+                    <img src="images/Sanitary-Pumps-product.jpg.png" alt="Pump Selection Guide">
+                    <div class="blog-card-content">
+                        <div class="blog-card-date">July 15, 2025</div>
+                        <h3>Selecting the Right Pump for Your Application</h3>
+                        <p>A comprehensive guide to choosing the perfect pump for your specific needs. Learn about flow rates, head requirements, material compatibility, and other critical factors...</p>
+                    <center><a href="#" class="btn btn-secondary" style="margin-top: 1rem;">Read Full Article</a></center>
+                    </div>
+                </div>
+
+                <!-- Blog Post 5 -->
+                <div class="blog-card" data-category="maintenance" data-title="Centrifugal Pump Problems and Solutions">
+                    <img src="images/Centrifugal-Pumps-product.jpg.jpg" alt="Pump Troubleshooting">
+                    <div class="blog-card-content">
+                        <div class="blog-card-date">July 07, 2025</div>
+                        <h3>Centrifugal Pump Problems and Solutions</h3>
+                        <p>Identify and troubleshoot the most frequent pump issues. From cavitation to seal failures, learn how to diagnose problems early and implement effective solutions...</p>
+                    <center><a href="#" class="btn btn-secondary" style="margin-top: 1rem;">Read Full Article</a></center>
+                    </div>
+                </div>
+
+                <!-- Blog Post 6 -->
+                <div class="blog-card" data-category="industry" data-title="Sustainable Pumping Solutions for Modern Industries">
+                    <img src="images/axial-flow-pump-product.jpg.png" alt="Sustainable Solutions">
+                    <div class="blog-card-content">
+                        <div class="blog-card-date">June 28, 2025</div>
+                        <h3>Sustainable Pumping Solutions for Modern Industries</h3>
+                        <p>How modern pump technology is helping industries reduce their carbon footprint. Explore energy-efficient designs and environmentally friendly materials...</p>
+                    <center><a href="#" class="btn btn-secondary" style="margin-top: 1rem;">Read Full Article</a></center>
+                    </div>
+                </div>
+
+            <!-- No Results Message (Hidden by default) -->
+            <div id="noResults" style="display: none; text-align: center; padding: 3rem; color: var(--text-light);">
+                <h3>No blog posts found matching your search criteria.</h3>
+                <p>Try adjusting your search terms or category filter.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Jay Industries</h3>
+                <p>Leading manufacturer of industrial pumps with a commitment to quality, innovation, and customer satisfaction.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>📧 info@pumppro.com</li>
+                    <li>📞 +91 7990858976</li>
+                    <li>📍 C-13, 14, Sikotar Estate, near Shree Hari Darashan Ind. Estate, Phase IV, Vatva GIDC, Ahmedabad, Gujarat 382445</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <img src="images/linkedin.png.png" alt="LinkedIn">
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <img src="images/twitter.png.png" alt="Twitter">
+                        </a>
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <img src="images/facebook.png.png" alt="Facebook">
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <img src="images/instagram.png.png" alt="Instagram">
+                        </a>
+                    </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Jay Industries. All rights reserved.||
+                Made With ❤️ by
+                <a href="https://www.linkedin.com/in/jitendra-prajapati-b3971a194/"
+                  ><b>Jitendra Prajapati</b></a>
+                </p>
+        </div>
+    </footer>
+<!-- Cursor Trail -->
+<div class="custom-cursor"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

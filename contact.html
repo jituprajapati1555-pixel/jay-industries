@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <meta name="description" content="Contact Jay Industries for industrial pump inquiries, quotes, technical support, and custom solutions. Get in touch with our expert team.">
+    <meta name="keywords" content="contact pump manufacturer, pump quote, technical support, pump inquiry">
+    <title>Contact Us - Get in Touch with PumpPro Industries</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <img src="images/jay-industries.png.png" alt="Jay-Industries">
+                </div>
+                <span>Jay Industries</span>
+            </div>
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+                <div class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contact Hero Section -->
+    <section class="contact-hero">
+        <div class="container-header">
+            <b><p style="font-size: 2.8rem; margin-top: 1rem;"<h1>Get in Touch</h1></p></b>
+            <p style="font-size: 1.2rem; margin-top: 1rem;">We're here to help with all your industrial pump needs</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+
+    <!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Form Toggle</title>
+  <script src="/_sdk/element_sdk.js"></script>
+  <style>
+        body {
+            box-sizing: border-box;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            height: 100%;
+            width: 100%;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow-x: hidden;
+        }
+
+        .main-wrapper {
+            min-height: 100%;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            transition: background-color 0.6s ease;
+            overflow-y: auto;
+        }
+
+        .main-wrapper.dark-mode {
+            background-color: #f5f7fa;
+        }
+
+        .main-wrapper.light-mode {
+            background-color: #0a0a0a;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem;
+            gap: 2rem;
+            flex: 1;
+        }
+
+        @media (min-width: 768px) {
+            .container {
+                flex-direction: row;
+                align-items: center;
+                padding: 3rem;
+            }
+        }
+
+        .toggle-section {
+            flex: 0 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            gap: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .toggle-section {
+                flex: 0 0 35%;
+                min-height: 400px;
+            }
+        }
+
+        .toggle-label {
+            font-size: 1.5rem;
+            font-weight: 600;
+            text-align: center;
+            transition: color 0.6s ease;
+            letter-spacing: 0.5px;
+        }
+
+        .dark-mode .toggle-label {
+            color: #1a1a1a;
+        }
+
+        .light-mode .toggle-label {
+            color: #ffffff;
+        }
+
+        .toggle-switch {
+            position: relative;
+            width: 80px;
+            height: 40px;
+            background-color: #ccc;
+            border-radius: 40px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .toggle-switch.active {
+            background-color: #003d82;
+        }
+
+        .toggle-slider {
+            position: absolute;
+            top: 4px;
+            left: 4px;
+            width: 32px;
+            height: 32px;
+            background-color: white;
+            border-radius: 50%;
+            transition: transform 0.3s ease;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .toggle-switch.active .toggle-slider {
+            transform: translateX(40px);
+        }
+
+        .content-section {
+            flex: 1;
+            position: relative;
+            min-height: 500px;
+        }
+
+        .contact-details-card,
+        .form-section {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            width: 100%;
+            opacity: 0;
+            transform: translateY(30px);
+            pointer-events: none;
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .contact-details-card.visible,
+        .form-section.visible {
+            opacity: 1;
+            transform: translateY(0);
+            pointer-events: all;
+        }
+
+        .contact-card {
+            background: rgb(14, 13, 13);
+            backdrop-filter: blur(10px);
+            border-radius: 24px;
+            padding: 3rem;
+            box-shadow: 0 8px 32px rgba(250, 248, 248, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            max-width: 600px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        .contact-header {
+            margin-bottom: 2.5rem;
+            text-align: center;
+        }
+
+        .contact-heading {
+            font-size: 2.25rem;
+            font-weight: 700;
+            color: #f8f4f4;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-items {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            padding-bottom: 2rem;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        .contact-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .contact-item-label {
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: #f4f5f7;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        .contact-item-value {
+            font-size: 1.125rem;
+            color: #f4f5f7;
+            line-height: 1.6;
+        }
+
+        .contact-item-value a {
+            color: #f4f5f7;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .contact-item-value a:hover {
+            color: #003d82;
+        }
+
+        .form-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 24px;
+            padding: 3rem;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            transition: all 0.3s ease;
+            max-width: 600px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        .form-header {
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .form-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #1a1a1a;
+            margin-bottom: 0.5rem;
+        }
+
+        .form-subtitle {
+            font-size: 1rem;
+            color: #666;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 0.5rem;
+        }
+
+        .form-input,
+        .form-textarea {
+            width: 100%;
+            padding: 0.875rem 1rem;
+            font-size: 1rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            font-family: inherit;
+            background-color: #fafafa;
+        }
+
+        .form-input:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: #003d82;
+            background-color: #ffffff;
+            box-shadow: 0 0 0 4px rgba(246, 248, 246, 0.1);
+        }
+
+        .form-textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .submit-button {
+            width: 100%;
+            padding: 1rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: white;
+            background: linear-gradient(135deg, #519cf1 0%, #515253 100%);
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(139, 149, 236, 0.822);
+            margin-top: 1rem;
+        }
+
+        .submit-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(67, 67, 68, 0.822);
+        }
+
+        .submit-button:active {
+            transform: translateY(0);
+        }
+
+        .success-message {
+            display: none;
+            background-color: #d4edda;
+            color: #003d82;
+            padding: 1rem;
+            border-radius: 12px;
+            margin-top: 1rem;
+            text-align: center;
+            border: 1px solid #c3e6cb;
+        }
+
+        .success-message.show {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 767px) {
+            .contact-card,
+            .form-card {
+                padding: 2rem 1.5rem;
+            }
+
+            .contact-heading {
+                font-size: 1.875rem;
+            }
+
+            .form-title {
+                font-size: 1.75rem;
+            }
+
+            .toggle-label {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="https://cdn.tailwindcss.com" type="text/javascript"></script>
+ </head>
+ <body>
+  <div class="main-wrapper dark-mode" id="mainWrapper">
+   <div class="container">
+    <div class="toggle-section">
+     <h2 class="toggle-label" id="toggleLabel">Show / Hide Form</h2>
+     <div class="toggle-switch" id="toggleSwitch">
+      <div class="toggle-slider"></div>
+     </div>
+    </div>
+    <div class="content-section">
+     <div class="contact-details-card visible" id="contactDetailsCard">
+      <div class="contact-card">
+       <div class="contact-header">
+        <h2 class="contact-heading" id="contactHeading">Get In Touch</h2>
+       </div>
+       <div class="contact-items">
+        <div class="contact-item">
+         <div class="contact-item-label" id="addressLabel">
+          Address
+         </div>
+         <div class="contact-item-value" id="addressValue">
+            C-13, 14, Sikotar Estate, near Shree Hari Darashan Ind. Estate, Phase IV, Vatva GIDC, Ahmedabad, Gujarat 382445
+         </div>
+        </div>
+        <div class="contact-item">
+         <div class="contact-item-label" id="phoneLabel">
+          Phone
+         </div>
+         <div class="contact-item-value"><a href="tel:+917990858976" id="phoneValue">+91 7990858976</a>
+         </div>
+        </div>
+        <div class="contact-item">
+         <div class="contact-item-label" id="emailLabel">
+          Email
+         </div>
+         <div class="contact-item-value"><a href="mailto:info@pumppro.com" id="emailValue">info@pumppro.com</a>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+     <div class="form-section" id="formSection">
+      <div class="form-card">
+       <div class="form-header">
+        <h1 class="form-title" id="formTitle">Contact Us</h1>
+        <p class="form-subtitle" id="formSubtitle">We'd love to hear from you</p>
+       </div>
+       <form id="contactForm">
+        <div class="form-group"><label for="fullName" class="form-label">Full Name *</label> <input type="text" id="fullName" class="form-input" required>
+        </div>
+        <div class="form-group"><label for="email" class="form-label">Email Address *</label> <input type="email" id="email" class="form-input" required>
+        </div>
+        <div class="form-group"><label for="phone" class="form-label">Phone Number</label> <input type="tel" id="phone" class="form-input">
+        </div>
+        <div class="form-group"><label for="subject" class="form-label">Subject</label> <input type="text" id="subject" class="form-input">
+        </div>
+        <div class="form-group"><label for="message" class="form-label">Message</label> <textarea id="message" class="form-textarea"></textarea>
+        </div><button type="submit" class="submit-button" id="submitButton">Send Message</button>
+        <div class="success-message" id="successMessage">
+         Thank you! Your message has been sent successfully.
+        </div>
+       </form>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+  <script>
+        const defaultConfig = {
+            toggle_label: "Show / Hide Form",
+            contact_heading: "Get In Touch",
+            address_label: "Address",
+            address_text: "123 Business St, Suite 100\nNew York, NY 10001\nUnited States",
+            phone_label: "Phone",
+            phone_text: "+1 (555) 123-4567",
+            email_label: "Email",
+            email_text: "contact@company.com",
+            form_title: "Contact Us",
+            form_subtitle: "We'd love to hear from you",
+            submit_button_text: "Send Message"
+        };
+
+        async function onConfigChange(config) {
+            const toggleLabel = document.getElementById('toggleLabel');
+            const contactHeading = document.getElementById('contactHeading');
+            const addressLabel = document.getElementById('addressLabel');
+            const addressValue = document.getElementById('addressValue');
+            const phoneLabel = document.getElementById('phoneLabel');
+            const phoneValue = document.getElementById('phoneValue');
+            const emailLabel = document.getElementById('emailLabel');
+            const emailValue = document.getElementById('emailValue');
+            const formTitle = document.getElementById('formTitle');
+            const formSubtitle = document.getElementById('formSubtitle');
+            const submitButton = document.getElementById('submitButton');
+
+            if (toggleLabel) {
+                toggleLabel.textContent = config.toggle_label || defaultConfig.toggle_label;
+            }
+
+            if (contactHeading) {
+                contactHeading.textContent = config.contact_heading || defaultConfig.contact_heading;
+            }
+
+            if (addressLabel) {
+                addressLabel.textContent = config.address_label || defaultConfig.address_label;
+            }
+
+            if (addressValue) {
+                const addressText = config.address_text || defaultConfig.address_text;
+                addressValue.innerHTML = addressText.replace(/\n/g, '<br>');
+            }
+
+            if (phoneLabel) {
+                phoneLabel.textContent = config.phone_label || defaultConfig.phone_label;
+            }
+
+            if (phoneValue) {
+                const phoneText = config.phone_text || defaultConfig.phone_text;
+                phoneValue.textContent = phoneText;
+                phoneValue.href = 'tel:' + phoneText.replace(/\D/g, '');
+            }
+
+            if (emailLabel) {
+                emailLabel.textContent = config.email_label || defaultConfig.email_label;
+            }
+
+            if (emailValue) {
+                const emailText = config.email_text || defaultConfig.email_text;
+                emailValue.textContent = emailText;
+                emailValue.href = 'mailto:' + emailText;
+            }
+
+            if (formTitle) {
+                formTitle.textContent = config.form_title || defaultConfig.form_title;
+            }
+
+            if (formSubtitle) {
+                formSubtitle.textContent = config.form_subtitle || defaultConfig.form_subtitle;
+            }
+
+            if (submitButton) {
+                submitButton.textContent = config.submit_button_text || defaultConfig.submit_button_text;
+            }
+        }
+
+        function mapToCapabilities(config) {
+            return {
+                recolorables: [],
+                borderables: [],
+                fontEditable: undefined,
+                fontSizeable: undefined
+            };
+        }
+
+        function mapToEditPanelValues(config) {
+            return new Map([
+                ["toggle_label", config.toggle_label || defaultConfig.toggle_label],
+                ["contact_heading", config.contact_heading || defaultConfig.contact_heading],
+                ["address_label", config.address_label || defaultConfig.address_label],
+                ["address_text", config.address_text || defaultConfig.address_text],
+                ["phone_label", config.phone_label || defaultConfig.phone_label],
+                ["phone_text", config.phone_text || defaultConfig.phone_text],
+                ["email_label", config.email_label || defaultConfig.email_label],
+                ["email_text", config.email_text || defaultConfig.email_text],
+                ["form_title", config.form_title || defaultConfig.form_title],
+                ["form_subtitle", config.form_subtitle || defaultConfig.form_subtitle],
+                ["submit_button_text", config.submit_button_text || defaultConfig.submit_button_text]
+            ]);
+        }
+
+        if (window.elementSdk) {
+            window.elementSdk.init({
+                defaultConfig,
+                onConfigChange,
+                mapToCapabilities,
+                mapToEditPanelValues
+            });
+        }
+
+        const toggleSwitch = document.getElementById('toggleSwitch');
+        const contactDetailsCard = document.getElementById('contactDetailsCard');
+        const formSection = document.getElementById('formSection');
+        const mainWrapper = document.getElementById('mainWrapper');
+        const contactForm = document.getElementById('contactForm');
+        const successMessage = document.getElementById('successMessage');
+
+        let isFormVisible = false;
+
+        toggleSwitch.addEventListener('click', function() {
+            isFormVisible = !isFormVisible;
+            
+            if (isFormVisible) {
+                toggleSwitch.classList.add('active');
+                contactDetailsCard.classList.remove('visible');
+                
+                setTimeout(function() {
+                    formSection.classList.add('visible');
+                }, 300);
+                
+                mainWrapper.classList.remove('dark-mode');
+                mainWrapper.classList.add('light-mode');
+            } else {
+                toggleSwitch.classList.remove('active');
+                formSection.classList.remove('visible');
+                
+                setTimeout(function() {
+                    contactDetailsCard.classList.add('visible');
+                }, 300);
+                
+                mainWrapper.classList.remove('light-mode');
+                mainWrapper.classList.add('dark-mode');
+            }
+        });
+
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            successMessage.classList.add('show');
+            
+            setTimeout(function() {
+                contactForm.reset();
+                successMessage.classList.remove('show');
+            }, 3000);
+        });
+    </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9b31418dd53c032b',t:'MTc2NjU5MTQ0NS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
+
+<!-- Map Section -->
+<section class="map-section">
+  <div class="map-container">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3673.2785819465594!2d72.64318527588046!3d22.976781168034343!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e893bb7744f03%3A0x21be43c279cd5d5b!2sSikotar%20industrial%20estate!5e0!3m2!1sen!2sin!4v1766673011974!5m2!1sen!2sin"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Jay Industries</h3>
+                <p>Leading manufacturer of industrial pumps with a commitment to quality, innovation, and customer satisfaction.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>📧 info@pumppro.com</li>
+                    <li>📞 +91 7990858976</li>
+                    <li>📍 C-13, 14, Sikotar Estate, near Shree Hari Darashan Ind. Estate, Phase IV, Vatva GIDC, Ahmedabad, Gujarat 382445</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="LinkedIn">
+                        <img src="images/linkedin.png.png" alt="LinkedIn">
+                    </a>
+                    <a href="#" class="social-link" aria-label="Twitter">
+                        <img src="images/twitter.png.png" alt="Twitter">
+                    </a>
+                    <a href="#" class="social-link" aria-label="Facebook">
+                        <img src="images/facebook.png.png" alt="Facebook">
+                    </a>
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <img src="images/instagram.png.png" alt="Instagram">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Jay Industries. All rights reserved.||
+                Made With ❤️ by
+                <a href="https://www.linkedin.com/in/jitendra-prajapati-b3971a194/"
+                  ><b>Jitendra Prajapati</b></a>
+                </p>
+        </div>
+    </footer>
+<!-- Cursor Trail -->
+<div class="custom-cursor"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

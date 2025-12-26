@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <meta name="description" content="Explore our comprehensive range of industrial pumps: Centrifugal, Self-Priming, Axial, Sump, and Thermal pumps. Find the perfect solution for your industry.">
+    <meta name="keywords" content="industrial pumps, centrifugal pumps, self-priming pumps, sump pumps, thermal pumps, pump catalog">
+    <title>Products - Industrial Pump Catalog</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                 <img src="images/jay-industries.png.png" alt="Jay-Industries">
+                </div>
+                <span>Jay Industries</span>
+            </div>
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+                <div class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Products Header -->
+    <section class="products-header">
+        <div class="container">
+            <h1>Our Product Range</h1>
+            <p style="font-size: 1.2rem; margin-top: 1rem;">High-Performance Industrial Pumps for Every Application</p>
+        </div>
+    </section>
+
+    <!-- Filter Bar -->
+    <section class="section" style="padding-top: 2rem;">
+        <div class="container">
+            <div class="filter-bar">
+                <h3 style="text-align: center; margin-bottom: 1rem; color: var(--primary-color);">Filter by Industry</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Products</button>
+                    <button class="filter-btn" data-filter="water">Water Treatment</button>
+                    <button class="filter-btn" data-filter="oil">Power Generation</button>
+                    <button class="filter-btn" data-filter="power">Oil & Gas</button>
+                    <button class="filter-btn" data-filter="chemical">Construction</button>
+                    <button class="filter-btn" data-filter="manufacturing">Chemicals</button>
+                    <button class="filter-btn" data-filter="manufacturing">Pharmaceutical</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="section">
+        <div class="container">
+            <div class="products-grid">
+                <!-- Centrifugal Pumps -->
+                <div class="product-item" data-industry="water,manufacturing,chemical">
+                    <img src="images/Centrifugal-Pumps-product.jpg.jpg" alt="Centrifugal Pump">
+                    <div class="product-item-content">
+                        <h3><center>Centrifugal Pumps</center></h3>
+                        <ul class="product-specs">
+                            <li><strong>Flow Rate:</strong> Up to 10,000 GPM</li>
+                            <li><strong>Head:</strong> Up to 500 ft</li>
+                            <li><strong>Materials:</strong> Cast Iron, Stainless Steel, Bronze</li>
+                            <li><strong>Applications:</strong> Water treatment, Chemical processing, General industrial</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="contact.html" class="btn btn-secondary">Request Brochure</a>
+                            <a href="contact.html" class="btn btn-secondary">Get Quote</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Self-Priming Pumps -->
+                <div class="product-item" data-industry="water,manufacturing">
+                    <img src="images/Self-Priming-Pump-product.jpg.jpg" alt="Self-Priming Pump">
+                    <div class="product-item-content">
+                        <h3><center>Self-Priming Pumps</center></h3>
+                        <ul class="product-specs">
+                            <li><strong>Flow Rate:</strong> Up to 5,000 GPM</li>
+                            <li><strong>Priming Time:</strong> Less than 5 minutes</li>
+                            <li><strong>Materials:</strong> Cast Iron, Stainless Steel, Bronze</li>
+                            <li><strong>Applications:</strong> Wastewater, Dewatering, Transfer operations</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="contact.html" class="btn btn-secondary">Request Brochure</a>
+                            <a href="contact.html" class="btn btn-secondary">Get Quote</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Axial Flow Pumps -->
+                <div class="product-item" data-industry="water,power">
+                    <img src="images/axial-flow-pump-product.jpg.png" alt="Axial Flow Pump">
+                    <div class="product-item-content">
+                        <h3><center>Axial Flow Pumps</center></h3>
+                        <ul class="product-specs">
+                            <li><strong>Flow Rate:</strong> Up to 50,000 GPM</li>
+                            <li><strong>Head:</strong> Up to 50 ft</li>
+                            <li><strong>Materials:</strong> Cast Iron, Stainless Steel, Bronze</li>
+                            <li><strong>Applications:</strong> High-volume transfer, Circulation, Irrigation</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="contact.html" class="btn btn-secondary">Request Brochure</a>
+                            <a href="contact.html" class="btn btn-secondary">Get Quote</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sump Pumps -->
+                <div class="product-item" data-industry="water,manufacturing">
+                    <img src="images/Sump-pump-product.jpg.png" alt="Sump Pump">
+                    <div class="product-item-content">
+                        <h3><center>Sump Pumps</center></h3>
+                        <ul class="product-specs">
+                            <li><strong>Flow Rate:</strong> Up to 3,000 GPM</li>
+                            <li><strong>Submergence:</strong> Full submersible</li>
+                            <li><strong>Materials:</strong> Cast Iron, Stainless Steel</li>
+                            <li><strong>Applications:</strong> Wastewater, Sump drainage, Flood control</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="contact.html" class="btn btn-secondary">Request Brochure</a>
+                            <a href="contact.html" class="btn btn-secondary">Get Quote</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thermal Oil Pumps -->
+                <div class="product-item" data-industry="power,oil,chemical">
+                    <img src="images/thermal-oil-pump-product.jpg.png" alt="Thermal Oil Pump">
+                    <div class="product-item-content">
+                        <h3><center>Thermal Oil Pumps</center></h3>
+                        <ul class="product-specs">
+                            <li><strong>Temperature:</strong> Up to 750°F</li>
+                            <li><strong>Flow Rate:</strong> Up to 2,000 GPM</li>
+                            <li><strong>Materials:</strong> Carbon Steel, Stainless</li>
+                            <li><strong>Applications:</strong> Heat transfer systems, Process heating</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="contact.html" class="btn btn-secondary">Request Brochure</a>
+                            <a href="contact.html" class="btn btn-secondary">Get Quote</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Magnetic drive pumps -->
+                <div class="product-item" data-industry="chemical,oil">
+                    <img src="images/Magnetic_Drive_Pumps-product.jpg.jpg" alt="Magnetic drive pumps">
+                    <div class="product-item-content">
+                        <h3><center>Magnetic drive pumps</center></h3>
+                        <ul class="product-specs">
+                            <li><strong>Flow Rate:</strong> Up to 5,000 GPM</li>
+                            <li><strong>Materials:</strong> Stainless Steel, PVDF</li>
+                            <li><strong>Sealing:</strong> Mechanical seal, Mag drive</li>
+                            <li><strong>Applications:</strong> Chemical processing, Corrosive fluids</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="contact.html" class="btn btn-secondary">Request Brochure</a>
+                            <a href="contact.html" class="btn btn-secondary">Get Quote</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vertical Centrifugal Pumps -->
+                <div class="product-item" data-industry="water,power,manufacturing">
+                    <img src="images/Vertical-Pumps-product.jpg.png" alt="Vertical Centrifugal Pumps">
+                    <div class="product-item-content">
+                        <h3><center>Vertical Centrifugal Pumps</center></h3>
+                        <ul class="product-specs">
+                            <li><strong>Flow Rate:</strong> Up to 8,000 GPM</li>
+                            <li><strong>Head:</strong> Up to 600 ft</li>
+                            <li><strong>Configuration:</strong> Horizontal/Vertical</li>
+                            <li><strong>Applications:</strong> Pressure boosting, Water supply systems</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="contact.html" class="btn btn-secondary">Request Brochure</a>
+                            <a href="contact.html" class="btn btn-secondary">Get Quote</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Centrifugal Sanitary Pumps -->
+                <div class="product-item" data-industry="power,manufacturing">
+                    <img src="images/Sanitary-Pumps-product.jpg.png" alt="Centrifugal Sanitary Pumps">
+                    <div class="product-item-content">
+                        <h3><center>Centrifugal Sanitary Pumps</center></h3>
+                        <ul class="product-specs">
+                            <li><strong>Flow Rate:</strong> Up to 5,000 GPM</li>
+                            <li><strong>Standards:</strong> UL/FM approved</li>
+                            <li><strong>Materials:</strong> Cast Iron, Bronze</li>
+                            <li><strong>Applications:</strong> Fire protection systems, Emergency services</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="contact.html" class="btn btn-secondary">Request Brochure</a>
+                            <a href="contact.html" class="btn btn-secondary">Get Quote</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gear pumps -->
+                <div class="product-item" data-industry="power,manufacturing">
+                    <img src="images/Gear-Pumps-Product.jpg.png" alt="Gear pumps">
+                    <div class="product-item-content">
+                        <h3><center>Gear pumps</center></h3>
+                        <ul class="product-specs">
+                            <li><strong>Flow Rate:</strong> Up to 7,000 GPM</li>
+                            <li><strong>Standards:</strong> UL/FM approved</li>
+                            <li><strong>Materials:</strong> Cast Iron, Bronze, Stainless Steel</li>
+                            <li><strong>Applications:</strong> Water supply systems, Chemical processing</li>
+                        </ul>
+                        <div class="product-actions">
+                            <a href="contact.html" class="btn btn-secondary">Request Brochure</a>
+                            <a href="contact.html" class="btn btn-secondary">Get Quote</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section" style="background-color: var(--light-gray);">
+        <div class="container" style="text-align: center;">
+            <h3 style="margin-bottom: 1rem;">Need a Custom Solution?</h3>
+            <p style="font-size: 1.1rem; color: var(--text-light); margin-bottom: 2rem;">
+                Our engineering team can design and manufacture pumps tailored to your specific requirements.
+            </p>
+            <a href="contact.html" class="btn btn-secondary">Contact Our Engineering Team</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Jay Industries</h3>
+                <p>Leading manufacturer of industrial pumps with a commitment to quality, innovation, and customer satisfaction.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="blogs.html">Blogs</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>📧 info@pumppro.com</li>
+                    <li>📞 +91 7990858976</li>
+                    <li>📍 C-13, 14, Sikotar Estate, near Shree Hari Darashan Ind. Estate, Phase IV, Vatva GIDC, Ahmedabad, Gujarat 382445</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="LinkedIn">
+                        <img src="images/linkedin.png.png" alt="LinkedIn">
+                    </a>
+                    <a href="#" class="social-link" aria-label="Twitter">
+                        <img src="images/twitter.png.png" alt="Twitter">
+                    </a>
+                    <a href="#" class="social-link" aria-label="Facebook">
+                        <img src="images/facebook.png.png" alt="Facebook">
+                    </a>
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <img src="images/instagram.png.png" alt="Instagram">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Jay Industries. All rights reserved.||
+                Made With ❤️ by
+                <a href="https://www.linkedin.com/in/jitendra-prajapati-b3971a194/"
+                  ><b>Jitendra Prajapati</b></a>
+                </p>
+        </div>
+    </footer>
+<!-- Cursor Trail -->
+<div class="custom-cursor"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
